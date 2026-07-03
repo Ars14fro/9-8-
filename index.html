@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Идеальный контур</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <!-- Навигация -->
+    <nav>
+      <div class="logo"><i class="fas fa-gem"></i> Идеальный контур</div>
+    </nav>
+    
+    <!-- Главный экран -->
+    <main id="home-screen" class="screen active">
+      <div class="welcome-card">
+        <h2 id="day-title">Сегодня</h2>
+        <p>Ваша программа тренировок на сегодня:</p>
+        <div id="today-blocks" class="blocks-container"></div>
+      </div>
+      <div class="library-section">
+        <h3>Библиотека упражнений</h3>
+        <div id="all-blocks" class="blocks-container grid"></div>
+      </div>
+    </main>
+
+    <!-- Экран тренировки -->
+    <main id="workout-screen" class="screen">
+      <button class="back-btn" onclick="goHome()"><i class="fas fa-arrow-left"></i> Назад</button>
+      <div class="exercise-card">
+        <div class="ex-icon" id="ex-icon">✨</div>
+        <h2 id="ex-title">Название</h2>
+        <div class="ex-meta">
+          <span class="badge" id="ex-target">Цель</span>
+        </div>
+        <div class="ex-content">
+          <div class="instruction-box">
+            <h4>Как выполнять:</h4>
+            <ul id="ex-steps"></ul>
+          </div>
+          <div class="tips-box" id="ex-tips-box">
+            <h4><i class="fas fa-lightbulb"></i> Совет:</h4>
+            <p id="ex-tips"></p>
+          </div>
+        </div>
+        
+        <div class="action-zone">
+          <div id="timer-display" class="hidden">00:60</div>
+          <div id="reps-display" class="hidden">x15 раз</div>
+          <button id="action-btn" class="main-btn">Начать</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
